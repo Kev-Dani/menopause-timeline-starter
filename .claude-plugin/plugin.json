@@ -1,0 +1,19 @@
+{
+  "name": "menopause-timeline-starter",
+  "displayName": "When Does Menopause Start? Your Menopause Timeline - Free Starter",
+  "version": "1.0.0",
+  "description": "A warm, evidence-based introduction to the menopause timeline for women in Canada and the United States: perimenopause, menopause and postmenopause explained, the timeline at a glance, why the 12-month rule matters, a quick where-am-I check-in that never diagnoses, and the warning signs that need a doctor. Informed by the personal experience of its creators, who are not doctors. Educational information only, not medical advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/menopause-timeline-starter",
+  "supportUrl": "https://github.com/Kev-Dani/menopause-timeline-starter/issues",
+  "keywords": [
+    "menopause",
+    "perimenopause",
+    "postmenopause",
+    "menopause age",
+    "menopause stages",
+    "women's health"
+  ]
+}
